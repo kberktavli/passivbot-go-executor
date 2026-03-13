@@ -1,0 +1,24 @@
+# Go
+/bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+
+# Python (Passivbot klasöründekiler için)
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Passivbot API Anahtarları
+api-keys.json
+configs/api-keys.json
+
+# Çevresel Değişkenler KASASI (Asla GitHub'a gitmemeli!)
+.env
